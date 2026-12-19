@@ -1,5 +1,9 @@
 # Nonand2 Portraits（立ち絵差し替え）
 
+**[ダウンロード](../../releases)** ｜ [入れ方](#入れ方) ｜ [画像の置き方](#画像の置き方) ｜ [ゲームの Steam ページ](https://store.steampowered.com/app/3942480/)
+
+**English:** Unofficial portrait replacement mod (prototype, BepInEx plugin: shows your own PNG files as the character portraits in conversations, no pictures included) for the single-player Steam game *The NOexistenceN of Morphean Paradox : The Forest of Silver Shallots* (不/存在的逐梦者：银葱之森, app ID 3942480). Documentation is in Japanese.
+
 『存在/しない逐夢者：銀葱の森』用の BepInEx プラグインです。
 **会話に出てくるキャラの立ち絵を、自分で用意した PNG 画像に差し替えます。** 表情差分（表情ごとの画像）にも対応しています。
 
@@ -8,7 +12,6 @@
 - 0.1.0 は試作版です。確認できている範囲は下の「動作確認の状況」を見てください。
 
 非公式の MOD です。ゲームの開発元・販売元とは関係ありません。
-Unofficial BepInEx plugin for the single-player Steam game with app ID 3942480: replaces the standing pictures of conversations with your own PNG files. No pictures are included. Documentation is in Japanese.
 
 ## ダウンロード
 
