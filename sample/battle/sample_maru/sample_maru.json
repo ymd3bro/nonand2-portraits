@@ -1,0 +1,100 @@
+{
+"skeleton": { "hash": "n2bs-sample-maru", "spine": "4.1.24", "x": -90, "y": 0, "width": 180, "height": 150, "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "body", "parent": "root", "y": 78 },
+	{ "name": "eyeL", "parent": "body", "x": -2, "y": 12 },
+	{ "name": "eyeR", "parent": "body", "x": 34, "y": 12 },
+	{ "name": "handL", "parent": "body", "x": -64, "y": -16 },
+	{ "name": "handR", "parent": "body", "x": 66, "y": -16 },
+	{ "name": "footL", "parent": "root", "x": -30, "y": 12 },
+	{ "name": "footR", "parent": "root", "x": 30, "y": 12 }
+],
+"slots": [
+	{ "name": "footL", "bone": "footL", "attachment": "footL" },
+	{ "name": "footR", "bone": "footR", "attachment": "footR" },
+	{ "name": "handL", "bone": "handL", "attachment": "handL" },
+	{ "name": "body", "bone": "body", "attachment": "body" },
+	{ "name": "eyeL", "bone": "eyeL", "attachment": "eyeL" },
+	{ "name": "eyeR", "bone": "eyeR", "attachment": "eyeR" },
+	{ "name": "handR", "bone": "handR", "attachment": "handR" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"footL": { "footL": { "path": "foot", "width": 44, "height": 24 } },
+			"footR": { "footR": { "path": "foot", "width": 44, "height": 24 } },
+			"handL": { "handL": { "path": "hand", "width": 30, "height": 30 } },
+			"handR": { "handR": { "path": "hand", "width": 30, "height": 30 } },
+			"body": { "body": { "width": 140, "height": 130 } },
+			"eyeL": { "eyeL": { "path": "eye", "width": 28, "height": 34 } },
+			"eyeR": { "eyeR": { "path": "eye", "width": 28, "height": 34 } }
+		}
+	}
+],
+"animations": {
+	"Idle": {
+		"bones": {
+			"body": {
+				"translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.6, "x": 0, "y": 5 }, { "time": 1.2, "x": 0, "y": 0 } ],
+				"scale": [ { "time": 0, "x": 1, "y": 1 }, { "time": 0.6, "x": 1.03, "y": 0.97 }, { "time": 1.2, "x": 1, "y": 1 } ]
+			},
+			"handL": { "rotate": [ { "time": 0, "value": 0 }, { "time": 0.6, "value": 10 }, { "time": 1.2, "value": 0 } ] },
+			"handR": { "rotate": [ { "time": 0, "value": 0 }, { "time": 0.6, "value": -10 }, { "time": 1.2, "value": 0 } ] }
+		}
+	},
+	"Ready": {
+		"bones": {
+			"body": {
+				"translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.2, "x": -6, "y": -8 }, { "time": 0.6, "x": -6, "y": -8 } ],
+				"scale": [ { "time": 0, "x": 1, "y": 1 }, { "time": 0.2, "x": 1.08, "y": 0.9 }, { "time": 0.6, "x": 1.08, "y": 0.9 } ]
+			},
+			"handR": { "translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.2, "x": -14, "y": 10 }, { "time": 0.6, "x": -14, "y": 10 } ] }
+		}
+	},
+	"Skill": {
+		"bones": {
+			"root": {
+				"translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.15, "x": -18, "y": 0 }, { "time": 0.35, "x": 110, "y": 0 }, { "time": 0.5, "x": 110, "y": 0 }, { "time": 0.9, "x": 0, "y": 0 } ]
+			},
+			"body": {
+				"rotate": [ { "time": 0, "value": 0 }, { "time": 0.15, "value": 10 }, { "time": 0.35, "value": -18 }, { "time": 0.5, "value": -12 }, { "time": 0.9, "value": 0 } ],
+				"scale": [ { "time": 0, "x": 1, "y": 1 }, { "time": 0.15, "x": 0.94, "y": 1.06 }, { "time": 0.35, "x": 1.12, "y": 0.92 }, { "time": 0.9, "x": 1, "y": 1 } ]
+			},
+			"handR": {
+				"translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.15, "x": -20, "y": 8 }, { "time": 0.35, "x": 34, "y": 14 }, { "time": 0.5, "x": 30, "y": 10 }, { "time": 0.9, "x": 0, "y": 0 } ]
+			}
+		}
+	},
+	"Damaged": {
+		"slots": {
+			"body": { "rgba": [ { "time": 0, "color": "ffffffff" }, { "time": 0.1, "color": "ff8a8aff" }, { "time": 0.4, "color": "ffffffff" } ] }
+		},
+		"bones": {
+			"root": { "translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.1, "x": -22, "y": 0 }, { "time": 0.4, "x": 0, "y": 0 } ] },
+			"body": {
+				"rotate": [ { "time": 0, "value": 0 }, { "time": 0.1, "value": 14 }, { "time": 0.4, "value": 0 } ],
+				"scale": [ { "time": 0, "x": 1, "y": 1 }, { "time": 0.1, "x": 0.92, "y": 1.06 }, { "time": 0.4, "x": 1, "y": 1 } ]
+			}
+		}
+	},
+	"Die": {
+		"bones": {
+			"body": {
+				"rotate": [ { "time": 0, "value": 0 }, { "time": 0.5, "value": 92 }, { "time": 0.9, "value": 92 } ],
+				"translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.5, "x": -34, "y": -22 }, { "time": 0.9, "x": -34, "y": -22 } ]
+			},
+			"eyeL": { "scale": [ { "time": 0, "x": 1, "y": 1 }, { "time": 0.3, "x": 1, "y": 0.15 }, { "time": 0.9, "x": 1, "y": 0.15 } ] },
+			"eyeR": { "scale": [ { "time": 0, "x": 1, "y": 1 }, { "time": 0.3, "x": 1, "y": 0.15 }, { "time": 0.9, "x": 1, "y": 0.15 } ] }
+		}
+	},
+	"Guard": {
+		"bones": {
+			"body": { "scale": [ { "time": 0, "x": 1, "y": 1 }, { "time": 0.15, "x": 1.06, "y": 0.94 }, { "time": 0.5, "x": 1.06, "y": 0.94 } ] },
+			"handL": { "translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.15, "x": 96, "y": 18 }, { "time": 0.5, "x": 96, "y": 18 } ] },
+			"handR": { "translate": [ { "time": 0, "x": 0, "y": 0 }, { "time": 0.15, "x": -4, "y": 26 }, { "time": 0.5, "x": -4, "y": 26 } ] }
+		}
+	}
+}
+}

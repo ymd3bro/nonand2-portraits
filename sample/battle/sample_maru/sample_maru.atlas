@@ -1,0 +1,11 @@
+sample_maru.png
+size:256,256
+filter:Linear,Linear
+body
+bounds:2,2,140,130
+eye
+bounds:146,2,28,34
+foot
+bounds:146,40,44,24
+hand
+bounds:146,68,30,30

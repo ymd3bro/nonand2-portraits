@@ -1,7 +1,8 @@
 // Nonand2 Portraits
 // BepInEx 6 (IL2CPP) plugin for the Steam game with app ID 3942480.
 //
-// Replaces the standing pictures of conversations with PNG files from a folder.
+// Replaces the standing pictures of conversations with PNG files from a folder (this file), and shows
+// your own Spine skeleton in place of a battle character (BattleSkins.cs).
 //
 // How the game shows a standing picture (found by reading the game's code):
 //   - the Yarn command "char_creat <name> <body> <faces> ..." loads the prefab <name>, instantiates it and
@@ -36,12 +37,14 @@ using UObject = UnityEngine.Object;
 
 namespace Nonand2Portraits
 {
-    [BepInPlugin("nonand2.portraits", "Nonand2 Portraits", "0.1.0")]
+    [BepInPlugin("nonand2.portraits", "Nonand2 Portraits", "0.2.0")]
     public class Plugin : BasePlugin
     {
         public override void Load()
         {
-            Portraits.Install(this, new Harmony("nonand2.portraits"), Config, Log);
+            Harmony harmony = new Harmony("nonand2.portraits");
+            Portraits.Install(this, harmony, Config, Log);   // standing pictures of conversations (this file)
+            Battle.Install(harmony, Config, Log);            // battle characters (BattleSkins.cs)
         }
     }
 
