@@ -24,7 +24,15 @@
 
 ## 入れ方
 
-必要なもの：ゲーム本体（Steam 版）と、[BepInEx 6（IL2CPP / Windows x64 版）](https://builds.bepinex.dev/projects/bepinex_be)。
+**必要なもの**
+
+| 必要なもの | ダウンロード |
+| --- | --- |
+| ゲーム本体（Steam 版） | [Steam ストアページ](https://store.steampowered.com/app/3942480/) |
+| BepInEx 6（IL2CPP / Windows x64 版） | [BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.793+dbc82f0.zip](https://builds.bepinex.dev/projects/bepinex_be/793/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.793%2Bdbc82f0.zip)（直接ダウンロード、約 34 MB） |
+| この MOD | [Releases](https://github.com/ymd3bro/nonand2-portraits/releases) の `Nonand2Portraits-*.zip` |
+
+BepInEx のほかのビルドは[公式の一覧](https://builds.bepinex.dev/projects/bepinex_be)にあります（`BepInEx-Unity.IL2CPP-win-x64-` で始まる zip を選びます）。
 開発時の環境は BepInEx 6.0.0-be.793、Unity 2022.3.62f2、Steam ビルド 25821321 です。
 
 1. BepInEx 6 (IL2CPP) をゲームフォルダに入れ、一度ゲームを起動して終了する。
@@ -352,7 +360,7 @@ Steam ビルド 25821321 時点の一覧です。
 .\build.ps1 -GameDir 'D:\SteamLibrary\steamapps\common\nonand2'
 ```
 
-- .NET SDK（8 以降）の C# コンパイラを使います。インターネットからの取得はありません。
+- [.NET SDK（8 以降）](https://dotnet.microsoft.com/ja-jp/download)の C# コンパイラを使います。インターネットからの取得はありません。
   SDK が PATH に無い場合は `-Dotnet 'C:\...\dotnet.exe'` で場所を指定します。
 - ゲームフォルダに BepInEx 6 を入れ、一度ゲームを起動してある必要があります（`BepInEx\interop` を参照します）。
 
